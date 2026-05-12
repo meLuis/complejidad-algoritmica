@@ -1,0 +1,17 @@
+# datos sensibles / pesados (no subir al repo)
+datos/productos.xlsx
+datos/items_compras.xlsx
+datos/ventas.xlsx
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# entornos virtuales
+venv/
+.env/
